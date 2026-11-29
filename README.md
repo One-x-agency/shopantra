@@ -1,12 +1,36 @@
-# React + Vite
+# shopantra
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Type:** Web front-end
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React
+- Sass
+- Vite
 
-## Expanding the ESLint configuration
+## Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+eslint.config.js
+index.html
+LICENSE
+package-lock.json
+package.json
+public/
+README.md
+src/
+vite.config.js
+```
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
+
+## License
+
+Proprietary. Copyright (c) 2026 One-x-agency. All rights reserved. See [LICENSE](LICENSE).
